@@ -68,3 +68,11 @@ The startup is an assembly example, not a general C runtime (it does not
 copy .data or clear .bss).
 
 See LICENSE and THIRD_PARTY_LICENSES.txt for original and derived work.
+
+## Related projects
+
+More from [tarelerulz](https://github.com/tarelerulz) (offline speech and AI on the Raspberry Pi 400):
+
+- [pico-experiments](https://github.com/tarelerulz/pico-experiments): Raspberry Pi Pico (RP2040) on-chip learning experiments
+- [pi400-ai-notes](https://github.com/tarelerulz/pi400-ai-notes): measured results for local speech, text-to-speech and LLMs on a Pi 400
+- [oido](https://github.com/tarelerulz/oido): offline speech-to-text for the Raspberry Pi 400 and Android phones
